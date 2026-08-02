@@ -1,0 +1,92 @@
+wall-watcher/
+
+│
+├── README.md
+├── .env.example
+├── docker-compose.yml
+│
+│
+├── frontend/
+│
+│   ├── package.json
+│   ├── next.config.ts
+│   ├── tailwind.config.ts
+│   ├── tsconfig.json
+│   │
+│   ├── app/
+│   │   │
+│   │   ├── page.tsx
+│   │   ├── layout.tsx
+│   │   │
+│   │   ├── dashboard/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── reports/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── alerts/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   │
+│   │   └── profile/
+│   │       └── page.tsx
+│   │
+│   ├── components/
+│   │
+│   │   ├── Navbar.tsx
+│   │   ├── MarketCard.tsx
+│   │   ├── BiasCard.tsx
+│   │   ├── EventCard.tsx
+│   │   ├── SectorRadar.tsx
+│   │   ├── AlertCard.tsx
+│   │   └── EconomicCalendar.tsx
+│   │
+│   ├── lib/
+│   │
+│   │   ├── api.ts
+│   │   └── supabase.ts
+│   │
+│   └── styles/
+│       └── globals.css
+│
+│
+├── backend/
+│
+│   ├── requirements.txt
+│   ├── main.py
+│   │
+│   ├── api/
+│   │
+│   │   ├── routes_reports.py
+│   │   ├── routes_market.py
+│   │   ├── routes_alerts.py
+│   │   └── routes_users.py
+│   │
+│   ├── engines/
+│   │
+│   │   ├── ai_engine.py
+│   │   ├── news_engine.py
+│   │   ├── market_engine.py
+│   │   ├── sentiment_engine.py
+│   │   └── report_engine.py
+│   │
+│   ├── database/
+│   │
+│   │   ├── connection.py
+│   │   ├── models.py
+│   │   └── migrations/
+│   │
+│   ├── automation/
+│   │
+│   │   ├── morning_report.py
+│   │   └── alert_monitor.py
+│   │
+│   └── config/
+│       └── settings.py
+│
+│
+└── database/
+    │
+    └── schema.sql
